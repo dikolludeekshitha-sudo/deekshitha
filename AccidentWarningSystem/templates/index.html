@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Accident Warning System</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='style.css')}}"">
+</head>
+
+<body>
+
+<header>
+    <h1>🚗 Accident Warning System</h1>
+    <p>Smart Road Safety Monitoring</p>
+</header>
+
+<div class="container">
+
+    <h2>Vehicle Monitoring Dashboard</h2>
+
+    <label>Vehicle Speed (km/h)</label>
+    <input type="number" id="speed"
+           placeholder="Enter speed">
+
+    <label>Weather</label>
+    <select id="weather">
+        <option value="clear">Clear</option>
+        <option value="rain">Rain</option>
+    </select>
+
+    <label>Time</label>
+    <select id="time">
+        <option value="day">Daytime</option>
+        <option value="night">Nighttime</option>
+    </select>
+
+    <button onclick="checkRisk()">
+        Check Accident Risk
+    </button>
+
+    <div id="result">
+        Your risk result will appear here.
+    </div>
+
+</div>
+
+<script src="{{url_for('static',filename='script.js')}}""></script>
+
+</body>
+</html>
